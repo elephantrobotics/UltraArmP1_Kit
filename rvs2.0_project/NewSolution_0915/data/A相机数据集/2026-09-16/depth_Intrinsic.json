@@ -1,0 +1,60 @@
+{
+    "ObjectType": "IntrinsicParam",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 2203627857936,
+                    "UCV_TYPE_NAME": "IntrinsicParam",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "2203627857936": {
+                    "Intrinsic": {
+                        "has_value": true,
+                        "value": {
+                            "col0": {
+                                "x": 862.685302734375,
+                                "y": 0.0,
+                                "z": 0.0
+                            },
+                            "col1": {
+                                "x": 0.0,
+                                "y": 862.685302734375,
+                                "z": 0.0
+                            },
+                            "col2": {
+                                "x": 626.8928833007813,
+                                "y": 392.7115478515625,
+                                "z": 1.0
+                            }
+                        }
+                    },
+                    "Intrinsic3dIn2dPose": {
+                        "has_value": true,
+                        "value": {
+                            "position": {
+                                "x": -0.010592995352990938,
+                                "y": -0.000031292677735230036,
+                                "z": 0.00009479445339741244
+                            },
+                            "rotation": {
+                                "x": -0.0009147190257551776,
+                                "y": -0.006877782177046642,
+                                "z": 0.002535301098656205,
+                                "w": 0.9999727153030706
+                            }
+                        }
+                    },
+                    "ScaleUnit": {
+                        "has_value": true,
+                        "value": 1.0
+                    },
+                    "INSTANCE_ID": 2203627857936,
+                    "UCV_TYPE_NAME": "IntrinsicParam"
+                }
+            }
+        }
+    }
+}

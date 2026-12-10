@@ -1,0 +1,48 @@
+{
+    "name": "elephant_block",
+    "vendor": "Percipio",
+    "author": "Admin",
+    "createTime": "2026-09-15T13:56:20.034113+00:00",
+    "version": "v0.0.1",
+    "resultType": "polygon",
+    "inputImgType": "RGB",
+    "imgHeight": 960,
+    "imgWidth": 960,
+    "imgChannel": 3,
+    "modelHeight": 960,
+    "modelWidth": 960,
+    "modelChannel": 3,
+    "className": [
+        "block"
+    ],
+    "scoreThreshold": 0.6,
+    "nmsThreshold": 0.7,
+    "calc_chart": [
+        {
+            "name": "yoloPreprocess",
+            "platform": "cpu",
+            "preProcessMethod": "yoloPreprocess",
+            "path": "/"
+        },
+        {
+            "name": "libtorch",
+            "platform": "libtorch",
+            "precision": "float32",
+            "exportMethod": "tracing",
+            "path": "model/best_cpu.torchscript",
+            "useCuda": false,
+            "inputDims": [
+                1,
+                3,
+                960,
+                960
+            ]
+        },
+        {
+            "name": "YoloV8Seg",
+            "platform": "cpu",
+            "reProcessMethod": "YoloV8Seg",
+            "path": "PercipioDLExtraModule.dll"
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "ObjectType": "DeviceObjectInfo",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 2455236914864,
+                    "UCV_TYPE_NAME": "DeviceObjectInfo",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "2455236914864": {
+                    "ProjectDevices": [
+                        {
+                            "venderName": "ty",
+                            "sn": "207000173348",
+                            "description": "从相机获取图像",
+                            "model": "GM461-U2",
+                            "initFeatureFile": "C:\\Users\\Elephant\\Desktop\\day_respone\\USB_CAM_CONFIG.json"
+                        },
+                        {
+                            "venderName": "ty",
+                            "sn": "207000173337",
+                            "description": "从相机获取图像",
+                            "model": "GM461-U2",
+                            "initFeatureFile": ""
+                        }
+                    ],
+                    "ReconnectionInfo": {
+                        "MaxAttempts": 3,
+                        "IntervalMs": 3000,
+                        "EnableAutoReconnect": true
+                    },
+                    "INSTANCE_ID": 2455236914864,
+                    "UCV_TYPE_NAME": "DeviceObjectInfo"
+                }
+            }
+        }
+    }
+}

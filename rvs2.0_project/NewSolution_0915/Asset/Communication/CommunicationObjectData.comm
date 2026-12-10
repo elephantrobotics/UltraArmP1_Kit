@@ -1,0 +1,61 @@
+{
+    "ObjectType": "CommunicationObject",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 1912947670528,
+                    "UCV_TYPE_NAME": "CommunicationObject",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "1912947670528": {
+                    "CommVersion": "0.0.1",
+                    "CommRobotInfo": {
+                        "RobotBrandType": 0,
+                        "EulerModelType": 0,
+                        "EulerRotateType": 1,
+                        "EulerScrewType": 1,
+                        "RobotName": ""
+                    },
+                    "EunmCommType": 0,
+                    "CommAdpater": {
+                        "AdpaterProjectDir": "",
+                        "_AdpaterIPAdress": "",
+                        "_AdapterPort": 0
+                    },
+                    "CommStandPort": {
+                        "EunmCommProtocol": 0,
+                        "EunmCommFormatType": 0,
+                        "IPadress": "0.0.0.0",
+                        "PortDataLength": 1,
+                        "Port": [
+                            50000
+                        ],
+                        "PortType": 0,
+                        "Endian": 0,
+                        "Addr_offset": 0,
+                        "S7slot": 0,
+                        "S7dbidDataLength": 0,
+                        "S7dbid": [],
+                        "Mcplc": 0,
+                        "Mcaddr": 0,
+                        "CycleTime": 100
+                    },
+                    "CommAdvancedSetting": {
+                        "SendPoseMax": 20,
+                        "GetVizTimeOut": 30,
+                        "GetVisionDataTimeOut": 30,
+                        "CaptureReturnEnable": false,
+                        "TimeoutSecondWaitSnapshot": 10
+                    },
+                    "OpenLoadEnable": false,
+                    "UiSwitch": true,
+                    "INSTANCE_ID": 1912947670528,
+                    "UCV_TYPE_NAME": "CommunicationObject"
+                }
+            }
+        }
+    }
+}

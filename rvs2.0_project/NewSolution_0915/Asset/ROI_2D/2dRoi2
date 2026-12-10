@@ -1,0 +1,28 @@
+{
+    "ObjectType": "Box2D",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 2681173126752,
+                    "UCV_TYPE_NAME": "Box2D",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "2681173126752": {
+                    "center": {
+                        "x": 696.0509554140126,
+                        "y": 512.6114649681527
+                    },
+                    "size": {
+                        "width": 250.700636942675,
+                        "height": 279.23566878980887
+                    },
+                    "INSTANCE_ID": 2681173126752,
+                    "UCV_TYPE_NAME": "Box2D"
+                }
+            }
+        }
+    }
+}

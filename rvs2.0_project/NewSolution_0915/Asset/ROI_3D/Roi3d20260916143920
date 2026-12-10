@@ -1,0 +1,40 @@
+{
+    "ObjectType": "OrientedBoundingBoxObject",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 1806131424144,
+                    "UCV_TYPE_NAME": "OrientedBoundingBoxObject",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "1806131424144": {
+                    "OBB": {
+                        "HalfLengths": {
+                            "x": 0.08961020410060883,
+                            "y": 0.10221169143915176,
+                            "z": 0.11115942895412444
+                        },
+                        "CenterPose": {
+                            "position": {
+                                "x": 0.046523746103048325,
+                                "y": 0.008051561191678047,
+                                "z": 0.4126057028770447
+                            },
+                            "rotation": {
+                                "x": 0.0,
+                                "y": 0.0,
+                                "z": 0.0,
+                                "w": 1.0
+                            }
+                        }
+                    },
+                    "INSTANCE_ID": 1806131424144,
+                    "UCV_TYPE_NAME": "OrientedBoundingBoxObject"
+                }
+            }
+        }
+    }
+}

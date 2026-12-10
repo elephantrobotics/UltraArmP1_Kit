@@ -1,0 +1,36 @@
+{
+    "ObjectType": "TargetObjectInfo",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 1913038453056,
+                    "UCV_TYPE_NAME": "TargetObjectInfo",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "1913038453056": {
+                    "GeometryCenterPose": {
+                        "position": {
+                            "x": 0.049283878326416015,
+                            "y": 0.003252195358276367,
+                            "z": 0.4229379577636719
+                        },
+                        "rotation": {
+                            "x": 0.0,
+                            "y": 0.0,
+                            "z": 0.0,
+                            "w": 1.0
+                        }
+                    },
+                    "ModelDiameter": 0.04367779604631806,
+                    "PickPointInfoArray": [],
+                    "CreationMode": 1,
+                    "INSTANCE_ID": 1913038453056,
+                    "UCV_TYPE_NAME": "TargetObjectInfo"
+                }
+            }
+        }
+    }
+}

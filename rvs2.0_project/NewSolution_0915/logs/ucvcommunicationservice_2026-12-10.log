@@ -1,0 +1,43 @@
+[2026-12-10 15:42:46.862] [debug] [domain:ucv.rpc]已发送方法回复：SetLogDirectory，参数：[null]
+[2026-12-10 15:42:46.871] [debug] [domain:ucv.rpc]收到方法调用：start，参数：{"protocol":1,"ip":"0.0.0.0","port":50000,"datatype":0}
+[2026-12-10 15:42:46.871] [debug] [domain:ucv.communication]正在等待协议 `TCP 服务端` 启动。
+[2026-12-10 15:42:47.873] [debug] [domain:ucv.communication]通信服务启动配置：协议=TCP 服务端，地址=0.0.0.0，端口=50000。
+[2026-12-10 15:42:47.873] [warning] [domain:ucv.communication]TCP 服务已经停止，无需重复停止。
+[2026-12-10 15:42:47.874] [info] [domain:ucv.communication]TCP 服务正在监听 0.0.0.0:50000。
+[2026-12-10 15:42:47.875] [info] [domain:ucv.communication]通信服务已启动：协议=TCP 服务端，地址=0.0.0.0，端口=50000。
+[2026-12-10 15:42:47.965] [debug] [domain:ucv.communication]状态已更新为 在线。
+[2026-12-10 15:42:49.851] [info] [domain:ucv.communication]通信通道状态已变更为 在线。
+[2026-12-10 15:42:49.853] [debug] [domain:ucv.rpc]已发送方法回复：start，参数：[{"status":1}]
+[2026-12-10 15:43:50.989] [info] [domain:ucv.communication]TCP 客户端 127.0.0.1:62022 已连接，当前客户端数量=1。
+[2026-12-10 15:43:58.579] [info] [domain:ucv.communication]TCP 客户端 127.0.0.1:62022 发送消息：101,2,0,0,0,0,0,0,0,0
+[2026-12-10 15:43:58.579] [debug] [domain:ucv.communication]接收回调（string 类型）更新消息状态：id=1，内容=101,2,0,0,0,0,0,0,0,0。
+[2026-12-10 15:43:58.580] [info] [domain:ucv.communication]收到来自机器人的消息：内容=101,2,0,0,0,0,0,0,0,0。
+[2026-12-10 15:43:58.580] [debug] [domain:ucv.communication]{"msgid":0,"ascii_hex":0,"cmd":101,"raw_msg":"101,2,0,0,0,0,0,0,0,0\r","project":2,"target":0,"pose_type":0,"pose_joint":[0.0,0.0,0.0,0.0,0.0,0.0],"pose_cart":[0.0,0.0,0.0,0.0,0.0,0.0],"error_info":"SUCCESS"}
+[2026-12-10 15:43:58.580] [debug] [domain:ucv.communication]{"request":{"msgid":0,"ascii_hex":0,"cmd":101,"raw_msg":"101,2,0,0,0,0,0,0,0,0\r","project":2,"target":0,"pose_type":0,"pose_joint":[0.0,0.0,0.0,0.0,0.0,0.0],"pose_cart":[0.0,0.0,0.0,0.0,0.0,0.0],"error_info":"SUCCESS"}}
+[2026-12-10 15:43:58.580] [debug] [domain:ucv.rpc]已发送方法回复：start，参数：[{"request":{"msgid":0,"ascii_hex":0,"cmd":101,"raw_msg":"101,2,0,0,0,0,0,0,0,0\r","project":2,"target":0,"pose_type":0,"pose_joint":[0.0,0.0,0.0,0.0,0.0,0.0],"pose_cart":[0.0,0.0,0.0,0.0,0.0,0.0],"error_info":"SUCCESS"}}]
+[2026-12-10 15:43:58.583] [debug] [domain:ucv.rpc]收到方法调用：write，参数：{"response":{"cmd":101,"ip":"0.0.0.0","port":50000,"protocol":"tcp","raw_msg":"101,1102\r","role":"server","status":1102}}
+[2026-12-10 15:43:58.583] [debug] [domain:ucv.communication]CommChannel::WriteMessage：消息=101,1102
+[2026-12-10 15:43:58.583] [info] [domain:ucv.communication]通信通道正在写入消息：101,1102
+[2026-12-10 15:43:58.583] [info] [domain:ucv.communication]TCP 服务端已发送消息：目标=127.0.0.1:62022，数据长度=9，已发送=9，内容=101,1102。
+[2026-12-10 15:43:58.583] [info] [domain:ucv.communication]数据发送成功：目标=0.0.0.0:50000，指令码=101，数据长度=9，内容=101,1102。
+[2026-12-10 15:43:58.583] [info] [domain:ucv.communication]TCP 客户端 127.0.0.1:62022 发送消息：102,2
+[2026-12-10 15:43:58.584] [debug] [domain:ucv.communication]接收回调（string 类型）更新消息状态：id=2，内容=102,2。
+[2026-12-10 15:43:58.584] [info] [domain:ucv.communication]收到来自机器人的消息：内容=102,2。
+[2026-12-10 15:43:58.584] [debug] [domain:ucv.communication]{"msgid":1,"ascii_hex":0,"cmd":102,"raw_msg":"102,2\r","project":2,"index_num":0,"error_info":"SUCCESS"}
+[2026-12-10 15:43:58.584] [debug] [domain:ucv.communication]{"request":{"msgid":1,"ascii_hex":0,"cmd":102,"raw_msg":"102,2\r","project":2,"index_num":0,"error_info":"SUCCESS"}}
+[2026-12-10 15:43:58.584] [debug] [domain:ucv.rpc]已发送方法回复：start，参数：[{"request":{"msgid":1,"ascii_hex":0,"cmd":102,"raw_msg":"102,2\r","project":2,"index_num":0,"error_info":"SUCCESS"}}]
+[2026-12-10 15:44:00.675] [debug] [domain:ucv.rpc]收到方法调用：write，参数：{"response":{"cmd":102,"get_all":1,"ip":"0.0.0.0","port":50000,"pose":[[-11.14807705088674,256.7227654082151,-72.70901731772162,0.05056758279362888,1.3985415734483275,-177.92903148796807,0,0]],"protocol":"tcp","raw_msg":"102,1100","reserved":0,"role":"server","status":1100,"target":1}}
+[2026-12-10 15:44:00.675] [debug] [domain:ucv.communication]CommChannel::WriteMessage：消息=102,1100,1,1,0,-11.1481,256.7228,-72.7090,0.0506,1.3985,-177.9290,0,0
+[2026-12-10 15:44:00.675] [info] [domain:ucv.communication]通信通道正在写入消息：102,1100,1,1,0,-11.1481,256.7228,-72.7090,0.0506,1.3985,-177.9290,0,0
+[2026-12-10 15:44:00.676] [info] [domain:ucv.communication]TCP 服务端已发送消息：目标=127.0.0.1:62022，数据长度=70，已发送=70，内容=102,1100,1,1,0,-11.1481,256.7228,-72.7090,0.0506,1.3985,-177.9290,0,0。
+[2026-12-10 15:44:00.676] [info] [domain:ucv.communication]数据发送成功：目标=0.0.0.0:50000，指令码=102，数据长度=70，内容=102,1100,1,1,0,-11.1481,256.7228,-72.7090,0.0506,1.3985,-177.9290,0,0。
+[2026-12-10 15:44:14.868] [warning] [domain:ucv.communication]客户端 127.0.0.1:62022 已断开，连接已被对端关闭。
+[2026-12-10 15:44:14.868] [debug] [domain:ucv.communication]正在关闭 TCP 连接 127.0.0.1:62022。
+[2026-12-10 15:46:44.628] [debug] [domain:ucv.rpc]RPC 通道已断开：服务器=solution_group_1.communication_service
+[2026-12-10 15:46:44.639] [debug] [domain:ucv.rpc]收到方法调用：ExitProcess，参数：{"serviceName":"communication_service","group":"solution_group_1"}
+[2026-12-10 15:46:44.639] [debug] [domain:ucv.rpc]已发送方法回复：ExitProcess，参数：[{"result":true}]
+[2026-12-10 15:46:44.639] [debug] [domain:ucv.serviceapi]收到退出请求，方法：ExitProcess
+[2026-12-10 15:46:44.640] [debug] [domain:ucv.rpc]调用方法：UnregisterService，参数：{"serviceName":"communication_service","processId":4344,"group":"solution_group_1"}
+[2026-12-10 15:46:44.641] [debug] [domain:ucv.rpc]收到方法回复：UnregisterService，参数：[{"result":true}]
+[2026-12-10 15:46:44.641] [debug] [domain:ucv.serviceapi]服务注销结果（communication_service）：1
+[2026-12-10 15:46:44.641] [info] [domain:ucv.communication]通信服务进程正在退出。

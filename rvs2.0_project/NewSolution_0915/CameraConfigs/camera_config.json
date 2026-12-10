@@ -1,0 +1,19 @@
+{
+  "cameras": [
+    {
+      "cameraModel": "GM461-U2",
+      "sn": "207000173348",
+      "configFiles": [
+        "207000173348_20261026_155857.json",
+        "USB_CAM_CONFIG.json"
+      ],
+      "selectedConfigFile": ""
+    },
+    {
+      "cameraModel": "GM461-U2",
+      "sn": "207000173337",
+      "configFiles": [],
+      "selectedConfigFile": ""
+    }
+  ]
+}

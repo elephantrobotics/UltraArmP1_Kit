@@ -1,0 +1,321 @@
+{
+    "model": "GM461-E1",
+    "sn": "207000177586",
+    "version": "4.0.0",
+    "firmware": "1.3.16",
+    "algorithmConfig": "{\"operators\": {\"depth_inpainter\": {\"description\": \"Depth Inpainter - Fills holes in depth images\", \"enabled\": false, \"parameters\": [{\"description\": \"Kernel size for inpainting (must be odd)\", \"max\": 15, \"min\": 1, \"name\": \"kernel_size\", \"step\": 2, \"type\": 1, \"value\": 5}, {\"description\": \"Maximum internal hole size to fill\", \"max\": 500, \"min\": 0, \"name\": \"max_internal_hole\", \"step\": 1, \"type\": 1, \"value\": 60}]}, \"depth_speckle_filter\": {\"description\": \"Depth Speckle Filter - Removes speckle noise from depth images\", \"enabled\": true, \"parameters\": [{\"description\": \"Maximum speckle size to be filtered\", \"max\": 1000, \"min\": 0, \"name\": \"max_speckle_size\", \"step\": 1, \"type\": 1, \"value\": 250}, {\"description\": \"Maximum difference between speckle pixels\", \"max\": 255, \"min\": 0, \"name\": \"max_speckle_diff\", \"step\": 1, \"type\": 1, \"value\": 100}, {\"description\": \"Maximum Speckle Physical Size to be Filtered-Out\", \"max\": 10000, \"min\": 0, \"name\": \"max_physical_size\", \"step\": 0.10000000149011612, \"type\": 2, \"value\": 2500}]}}, \"version\": {\"major\": 1, \"minor\": 1, \"patch\": 0}}",
+    "features": [
+        {
+            "identifier": "DepthSgbmImageNumber",
+            "value": 1
+        },
+        {
+            "identifier": "DepthSgbmMatchWinHeight",
+            "value": 1
+        },
+        {
+            "identifier": "AcquisitionMode",
+            "value": 0
+        },
+        {
+            "identifier": "AcquisitionFrameRateEnable",
+            "value": false
+        },
+        {
+            "identifier": "DepthScaleUnit",
+            "value": 1.0
+        },
+        {
+            "identifier": "DepthSgbmDisparityNumber",
+            "value": 220
+        },
+        {
+            "identifier": "DepthSgbmDisparityOffset",
+            "value": 1
+        },
+        {
+            "identifier": "DepthSgbmHFilterHalfWin",
+            "value": true
+        },
+        {
+            "identifier": "DepthSgbmLRC",
+            "value": true
+        },
+        {
+            "identifier": "DepthSgbmLRCDiff",
+            "value": 7
+        },
+        {
+            "identifier": "DepthSgbmMatchWinWidth",
+            "value": 19
+        },
+        {
+            "identifier": "DepthSgbmMedFilter",
+            "value": true
+        },
+        {
+            "identifier": "DepthSgbmMedFilterThresh",
+            "value": 10
+        },
+        {
+            "identifier": "DepthSgbmSaturateFilterBlurSize",
+            "value": 7
+        },
+        {
+            "identifier": "DepthSgbmSaturateFilterDilateSize",
+            "value": 11
+        },
+        {
+            "identifier": "DepthSgbmSaturateFilterEnable",
+            "value": true
+        },
+        {
+            "identifier": "DepthSgbmSaturateFilterVal",
+            "value": 254
+        },
+        {
+            "identifier": "DepthSgbmSemiParamP1",
+            "value": 200
+        },
+        {
+            "identifier": "DepthSgbmSemiParamP1Scale",
+            "value": 10
+        },
+        {
+            "identifier": "DepthSgbmSemiParamP2",
+            "value": 200
+        },
+        {
+            "identifier": "DepthSgbmTextureFilterEnable",
+            "value": true
+        },
+        {
+            "identifier": "DepthSgbmTextureFilterMaxDistance",
+            "value": 3000
+        },
+        {
+            "identifier": "DepthSgbmSpeckleFilterEnable",
+            "value": false
+        },
+        {
+            "identifier": "DepthSgbmSpeckleFilterSize",
+            "value": 150
+        },
+        {
+            "identifier": "DepthSgbmSpeckleFilterMaxDiff",
+            "value": 64.0
+        },
+        {
+            "identifier": "DepthSgbmSpeckleFilterMaxPhysicalSize",
+            "value": 2500.0
+        },
+        {
+            "identifier": "DepthSgbmTextureFilterThreshold",
+            "value": 100
+        },
+        {
+            "identifier": "DepthSgbmTextureFilterValueOffset",
+            "value": 1
+        },
+        {
+            "identifier": "DepthSgbmTextureFilterWindowSize",
+            "value": 11
+        },
+        {
+            "identifier": "DepthSgbmUniqueAbsDiff",
+            "value": 400
+        },
+        {
+            "identifier": "DepthSgbmUniqueFactor",
+            "value": 50
+        },
+        {
+            "identifier": "DepthSgbmUniqueMaxCost",
+            "value": 15000
+        },
+        {
+            "identifier": "DeviceConnectionSelector",
+            "value": 0
+        },
+        {
+            "identifier": "DeviceDataCompressType",
+            "value": 2
+        },
+        {
+            "identifier": "DeviceFrameRecvTimeOut",
+            "value": 1327
+        },
+        {
+            "identifier": "DeviceLinkHeartbeatMode",
+            "value": 0
+        },
+        {
+            "identifier": "DeviceLinkHeartbeatTimeout",
+            "value": 3000
+        },
+        {
+            "identifier": "DeviceTimeSyncMode",
+            "value": 0
+        },
+        {
+            "identifier": "GevGVCPPendingAck",
+            "value": true
+        },
+        {
+            "identifier": "GevSCPD",
+            "value": 0
+        },
+        {
+            "identifier": "TriggerSelector",
+            "value": 2
+        },
+        {
+            "identifier": "TriggerSource",
+            "value": 8
+        },
+        {
+            "identifier": "Depth/ComponentEnable",
+            "value": true
+        },
+        {
+            "identifier": "Depth/PixelFormat",
+            "value": 17825976
+        },
+        {
+            "identifier": "Depth/BinningHorizontal",
+            "value": 1
+        },
+        {
+            "identifier": "Depth/BinningVertical",
+            "value": 1
+        },
+        {
+            "identifier": "Depth/ExposureAuto",
+            "value": false
+        },
+        {
+            "identifier": "Texture/ComponentEnable",
+            "value": true
+        },
+        {
+            "identifier": "Texture/PixelFormat",
+            "value": 2182610965
+        },
+        {
+            "identifier": "Texture/BinningHorizontal",
+            "value": 1
+        },
+        {
+            "identifier": "Texture/BinningVertical",
+            "value": 1
+        },
+        {
+            "identifier": "Texture/ExposureAuto",
+            "value": true
+        },
+        {
+            "identifier": "Texture/ExposureAutoLowerLimit",
+            "value": 13.0
+        },
+        {
+            "identifier": "Texture/ExposureAutoUpperLimit",
+            "value": 21000.0
+        },
+        {
+            "identifier": "Texture/ExposureTargetBrightness",
+            "value": 40
+        },
+        {
+            "identifier": "Texture/AutoFunctionAOIHeight",
+            "value": 298
+        },
+        {
+            "identifier": "Texture/AutoFunctionAOIOffsetX",
+            "value": 0
+        },
+        {
+            "identifier": "Texture/AutoFunctionAOIOffsetY",
+            "value": 0
+        },
+        {
+            "identifier": "Texture/AutoFunctionAOIWidth",
+            "value": 1280
+        },
+        {
+            "identifier": "Texture/BalanceWhiteAuto",
+            "value": true
+        },
+        {
+            "identifier": "Left/ComponentEnable",
+            "value": true
+        },
+        {
+            "identifier": "Left/PixelFormat",
+            "value": 17432646
+        },
+        {
+            "identifier": "Left/BinningHorizontal",
+            "value": 1
+        },
+        {
+            "identifier": "Left/BinningVertical",
+            "value": 1
+        },
+        {
+            "identifier": "Left/ExposureAuto",
+            "value": false
+        },
+        {
+            "identifier": "Left/ExposureTime",
+            "value": 4000.0
+        },
+        {
+            "identifier": "Left/AnalogGain",
+            "value": 16.0
+        },
+        {
+            "identifier": "Right/ComponentEnable",
+            "value": true
+        },
+        {
+            "identifier": "Right/PixelFormat",
+            "value": 17432646
+        },
+        {
+            "identifier": "Right/BinningHorizontal",
+            "value": 1
+        },
+        {
+            "identifier": "Right/BinningVertical",
+            "value": 1
+        },
+        {
+            "identifier": "Right/ExposureAuto",
+            "value": false
+        },
+        {
+            "identifier": "Right/ExposureTime",
+            "value": 4000.0
+        },
+        {
+            "identifier": "Right/AnalogGain",
+            "value": 16.0
+        },
+        {
+            "identifier": "LightController0/LightBrightness",
+            "value": 45
+        },
+        {
+            "identifier": "LightController0/LightEnable",
+            "value": true
+        },
+        {
+            "identifier": "DepthSgbmImageNumber",
+            "value": 1
+        },
+        {
+            "identifier": "DepthSgbmMatchWinHeight",
+            "value": 21
+        }
+    ]
+}

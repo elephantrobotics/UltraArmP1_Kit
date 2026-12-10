@@ -1,0 +1,35 @@
+{
+    "ObjectType": "RecipeConfig",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 1638617424992,
+                    "UCV_TYPE_NAME": "RecipeConfig",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "1638617424992": {
+                    "recipeConfigParameters": [
+                        {
+                            "INSTANCE_ID": 1638706928624,
+                            "UCV_TYPE_NAME": "RecipeConfigParameter",
+                            "IS_REFERENCE": true
+                        }
+                    ],
+                    "INSTANCE_ID": 1638617424992,
+                    "UCV_TYPE_NAME": "RecipeConfig"
+                },
+                "1638706928624": {
+                    "recipeName": "",
+                    "projectId": 1,
+                    "recipeId": 0,
+                    "stepIds": [],
+                    "INSTANCE_ID": 1638706928624,
+                    "UCV_TYPE_NAME": "RecipeConfigParameter"
+                }
+            }
+        }
+    }
+}

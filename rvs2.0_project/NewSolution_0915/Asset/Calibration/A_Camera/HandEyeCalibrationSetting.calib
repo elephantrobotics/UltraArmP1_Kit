@@ -1,0 +1,262 @@
+{
+    "ObjectType": "HandEyeCalibrationSetting",
+    "Object": {
+        "JSON_ARCHIVE": {
+            "UCV_ARCHIVE_OBJECT": {
+                "Object": {
+                    "INSTANCE_ID": 1364375176336,
+                    "UCV_TYPE_NAME": "HandEyeCalibrationSetting",
+                    "IS_REFERENCE": true
+                }
+            },
+            "UCV_ARCHIVE_OBJECT_MAP": {
+                "1364375176336": {
+                    "CameraInfo": {
+                        "CameraSN": "207000173348",
+                        "CameraType": "",
+                        "CameraModelName": "",
+                        "CameraIP": "",
+                        "CameraSubnetMask": "",
+                        "CameraMac": "",
+                        "CameraConfigVersion": "",
+                        "ImageType": 2,
+                        "CameraInfoRGB": {
+                            "CameraMaxSize": {
+                                "width": 1280,
+                                "height": 960
+                            },
+                            "CalibSize": {
+                                "width": 0,
+                                "height": 0
+                            },
+                            "Intrinsic": {
+                                "col0": {
+                                    "x": 804.6357421875,
+                                    "y": 0.0,
+                                    "z": 636.1115112304688
+                                },
+                                "col1": {
+                                    "x": 0.0,
+                                    "y": 804.4549560546875,
+                                    "z": 529.3682861328125
+                                },
+                                "col2": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 1.0
+                                }
+                            },
+                            "Extrinsic": {
+                                "col0": {
+                                    "x": 0.999919593334198,
+                                    "y": 0.0004587741568684578,
+                                    "z": -0.012670708820223808,
+                                    "w": 10.44346046447754
+                                },
+                                "col1": {
+                                    "x": -0.0006815670640207827,
+                                    "y": 0.9998451471328736,
+                                    "z": -0.017584586516022682,
+                                    "w": 0.013295086100697516
+                                },
+                                "col2": {
+                                    "x": 0.012660679407417774,
+                                    "y": 0.0175918098539114,
+                                    "z": 0.9997650980949402,
+                                    "w": -0.31917181611061096
+                                },
+                                "col3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 1.0
+                                }
+                            },
+                            "Distortion": {
+                                "V1": 0.0,
+                                "V2": 0.0,
+                                "V3": 0.0,
+                                "V4": 0.0,
+                                "V5": 0.0,
+                                "V6": 0.0,
+                                "V7": 0.0,
+                                "V8": 0.0,
+                                "V9": 0.0,
+                                "V10": 0.0,
+                                "V11": 0.0,
+                                "V12": 0.0
+                            },
+                            "ScaleUnit": 1.0
+                        },
+                        "CameraInfoDepth": {
+                            "CameraMaxSize": {
+                                "width": 640,
+                                "height": 400
+                            },
+                            "CalibSize": {
+                                "width": 0,
+                                "height": 0
+                            },
+                            "Intrinsic": {
+                                "col0": {
+                                    "x": 422.0628662109375,
+                                    "y": 0.0,
+                                    "z": 318.072021484375
+                                },
+                                "col1": {
+                                    "x": 0.0,
+                                    "y": 422.0628662109375,
+                                    "z": 197.2346343994141
+                                },
+                                "col2": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 1.0
+                                }
+                            },
+                            "Extrinsic": {
+                                "col0": {
+                                    "x": 1.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                },
+                                "col1": {
+                                    "x": 0.0,
+                                    "y": 1.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                },
+                                "col2": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 1.0,
+                                    "w": 0.0
+                                },
+                                "col3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 1.0
+                                }
+                            },
+                            "Distortion": {
+                                "V1": 0.0,
+                                "V2": 0.0,
+                                "V3": 0.0,
+                                "V4": 0.0,
+                                "V5": 0.0,
+                                "V6": 0.0,
+                                "V7": 0.0,
+                                "V8": 0.0,
+                                "V9": 0.0,
+                                "V10": 0.0,
+                                "V11": 0.0,
+                                "V12": 0.0
+                            },
+                            "ScaleUnit": 0.5
+                        },
+                        "CameraInfoIR": {
+                            "CameraMaxSize": {
+                                "width": 1280,
+                                "height": 800
+                            },
+                            "CalibSize": {
+                                "width": 0,
+                                "height": 0
+                            },
+                            "Intrinsic": {
+                                "col0": {
+                                    "x": 844.125732421875,
+                                    "y": 0.0,
+                                    "z": 636.14404296875
+                                },
+                                "col1": {
+                                    "x": 0.0,
+                                    "y": 844.125732421875,
+                                    "z": 394.4692687988281
+                                },
+                                "col2": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 1.0
+                                }
+                            },
+                            "Extrinsic": {
+                                "col0": {
+                                    "x": 1.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                },
+                                "col1": {
+                                    "x": 0.0,
+                                    "y": 1.0,
+                                    "z": 0.0,
+                                    "w": 0.0
+                                },
+                                "col2": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 1.0,
+                                    "w": 0.0
+                                },
+                                "col3": {
+                                    "x": 0.0,
+                                    "y": 0.0,
+                                    "z": 0.0,
+                                    "w": 1.0
+                                }
+                            },
+                            "Distortion": {
+                                "V1": 0.0,
+                                "V2": 0.0,
+                                "V3": 0.0,
+                                "V4": 0.0,
+                                "V5": 0.0,
+                                "V6": 0.0,
+                                "V7": 0.0,
+                                "V8": 0.0,
+                                "V9": 0.0,
+                                "V10": 0.0,
+                                "V11": 0.0,
+                                "V12": 0.0
+                            },
+                            "ScaleUnit": 1.0
+                        },
+                        "Timeout": 0.0,
+                        "VirtualMode": false
+                    },
+                    "CalibBoardData": {
+                        "_BoardName": "",
+                        "PatternSize": {
+                            "width": 16,
+                            "height": 9
+                        },
+                        "SideLength": 25.0
+                    },
+                    "CalibrationBoardType": 1,
+                    "CalibrationCircleBoardType": 1,
+                    "EyeCalibType": 0,
+                    "EulerScrewType": 1,
+                    "EulerCoordinateSystemType": 1,
+                    "EulerModelType": 0,
+                    "EulerRotateType": 1,
+                    "RobotData": {
+                        "RobotBrandType": 0,
+                        "RobotAxisType": 2,
+                        "RobotName": "",
+                        "MoveL": false,
+                        "RobotSpeedRatio": 0.0,
+                        "RobotWaitTime": 0.0
+                    },
+                    "IsSaveImage": true,
+                    "IsCheckIntrinstic": false,
+                    "ModifyTime": "2026-12-07 10:31:01",
+                    "INSTANCE_ID": 1364375176336,
+                    "UCV_TYPE_NAME": "HandEyeCalibrationSetting"
+                }
+            }
+        }
+    }
+}
