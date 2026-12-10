@@ -357,6 +357,9 @@ def workflow(depalletizing_robot,palletizing_robot,camera,conveyor_belt_directio
 
 if __name__=="__main__":
     try:
+        answer = input("确认工位清空，输入y后，按回车键开始：").strip().lower()
+        if answer != "y":
+            raise SystemExit("已取消")
         logger.info("==============================")
         logger.info("程序启动")
         logger.info("==============================")

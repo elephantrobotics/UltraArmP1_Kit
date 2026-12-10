@@ -544,6 +544,9 @@ if __name__ == "__main__":
     stop_thread = None
 
     try:
+        answer = input("确认工位清空，输入y后，按回车键开始：").strip().lower()
+        if answer != "y":
+            raise SystemExit("已取消")
         # 初始化 A、B 机械臂和相机
         a_arm = Robot(A_ROBOT_PORT, "A")
         b_arm = Robot(B_ROBOT_PORT, "B")
