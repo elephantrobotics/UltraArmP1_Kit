@@ -76,7 +76,7 @@ def workflow():
     # 回到零位
     print("1.回零位... ", end="", flush=True)
 
-    ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED))
 
     print("完成")
     get_status()
@@ -87,7 +87,7 @@ def workflow():
     print("2.关节运动... ")
 
     for i in range(len(MOVE_ANGLE)):
-        ARM.set_angles(MOVE_ANGLE[i], ROBOT_SPEED)
+        print("机械臂运动状态：",ARM.set_angles(MOVE_ANGLE[i], ROBOT_SPEED))
 
         print(f"姿态{i + 1}:")
         get_status()
@@ -98,7 +98,7 @@ def workflow():
     print("3.坐标运动... ")
 
     for i in range(len(MOVE_COORD)):
-        ARM.set_coords(MOVE_COORD[i], ROBOT_SPEED)
+        print("机械臂运动状态：",ARM.set_coords(MOVE_COORD[i], ROBOT_SPEED))
 
         print(f"位置{i + 1}:")
         get_status()
@@ -108,7 +108,7 @@ def workflow():
     # --------------------------------------------------------
     print("4.回零位... ", end="", flush=True)
 
-    ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED))
 
     print("完成")
     get_status()

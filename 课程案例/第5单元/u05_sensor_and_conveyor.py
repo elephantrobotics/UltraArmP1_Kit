@@ -61,7 +61,7 @@ if __name__ == "__main__":
     # 传送带正向运动 3 秒
     print("传送带正向运动3秒")
 
-    B_ARM.set_conveyor_control(1, 0, MOVE_SPEED, 0)
+    B_ARM.set_conveyor_control(1, 1, MOVE_SPEED, 0)
     time.sleep(3)
 
     B_ARM.set_conveyor_stop()
@@ -73,7 +73,7 @@ if __name__ == "__main__":
     # 传送带反向运动 3 秒
     print("传送带反向运动3秒")
 
-    B_ARM.set_conveyor_control(1, 1, MOVE_SPEED, 0)
+    B_ARM.set_conveyor_control(1, 0, MOVE_SPEED, 0)
     time.sleep(3)
 
     B_ARM.set_conveyor_stop()

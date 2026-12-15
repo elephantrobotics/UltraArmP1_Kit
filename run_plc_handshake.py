@@ -515,9 +515,12 @@ def workflow(
         )
 
         print("传感器开始检测")
-
+        deadline = time.monotonic() + 30
         while palletizing_robot.get_base_io_state(1) != 1:
-            time.sleep(1)
+            if time.monotonic() >= deadline:
+                b_arm.set_conveyor_stop()
+                raise TimeoutError("接收端30秒未到位，本次搬运结束")
+            time.sleep(0.1)
         
         time.sleep(2)
 

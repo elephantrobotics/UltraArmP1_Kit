@@ -56,19 +56,19 @@ def pick_and_place(pick: list, place: list, count: int):
     tmp_coord2 = place.copy()
 
     # 机械臂移动到初始角度
-    B_ARM.set_angles(INIT_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",B_ARM.set_angles(INIT_ANGLE, ROBOT_SPEED))
 
     # 移动到抓取点上方
     print("移动到抓取点上方")
 
-    tmp_coord1[2] += 60
-    B_ARM.set_coords(tmp_coord1, ROBOT_SPEED)
+    tmp_coord1[2] += 40
+    print("机械臂运动状态：",B_ARM.set_coords(tmp_coord1, ROBOT_SPEED))
 
     # 移动到抓取点
-    tmp_coord1[2] -= 60
+    tmp_coord1[2] -= 40
     print("移动到抓取点")
 
-    B_ARM.set_coords(tmp_coord1, ROBOT_SPEED)
+    print("机械臂运动状态：",B_ARM.set_coords(tmp_coord1, ROBOT_SPEED))
 
     # 打开吸泵，抓取木块
     print("打开吸泵")
@@ -77,23 +77,23 @@ def pick_and_place(pick: list, place: list, count: int):
     time.sleep(2)
 
     # 抬升木块
-    tmp_coord1[2] += 60
-    B_ARM.set_coords(tmp_coord1, ROBOT_SPEED)
+    tmp_coord1[2] += 40
+    print("机械臂运动状态：",B_ARM.set_coords(tmp_coord1, ROBOT_SPEED))
 
     # 移动到放置点上方
     print("移动到放置点上方")
 
-    B_ARM.set_angles(TEMP_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",B_ARM.set_angles(TEMP_ANGLE, ROBOT_SPEED))
 
-    tmp_coord2[2] += 60
+    tmp_coord2[2] += 50
     tmp_coord2[0] += X_OFFSET * count
-    B_ARM.set_coords(tmp_coord2, ROBOT_SPEED)
+    print("机械臂运动状态：",B_ARM.set_coords(tmp_coord2, ROBOT_SPEED))
 
     # 移动到放置点
     print("移动到放置点")
 
-    tmp_coord2[2] -= 60
-    B_ARM.set_coords(tmp_coord2, ROBOT_SPEED)
+    tmp_coord2[2] -= 50
+    print("机械臂运动状态：",B_ARM.set_coords(tmp_coord2, ROBOT_SPEED))
 
     # 关闭吸泵，释放木块
     print("关闭吸泵")
@@ -104,11 +104,11 @@ def pick_and_place(pick: list, place: list, count: int):
     B_ARM.set_pump_state(2)
 
     # 抬升并返回初始位置
-    tmp_coord2[2] += 60
-    B_ARM.set_coords(tmp_coord2, ROBOT_SPEED)
+    tmp_coord2[2] += 50
+    print("机械臂运动状态：",B_ARM.set_coords(tmp_coord2, ROBOT_SPEED))
 
-    B_ARM.set_angles(TEMP_ANGLE, ROBOT_SPEED)
-    B_ARM.set_angles(INIT_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",B_ARM.set_angles(TEMP_ANGLE, ROBOT_SPEED))
+    print("机械臂运动状态：",B_ARM.set_angles(INIT_ANGLE, ROBOT_SPEED))
 
     # 释放临时变量引用
     tmp_coord1 = None

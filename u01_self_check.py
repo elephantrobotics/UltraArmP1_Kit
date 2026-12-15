@@ -140,7 +140,7 @@ def check_left_arm():
 
     try:
         arm = UltraArmP1(B_ROBOT_PORT)
-        arm.set_angles([0,0,90,0],10)
+        print("机械臂运动状态：",arm.set_angles([0,0,90,0],10))
         # 读取当前关节角度
         angles = arm.get_angles_info()
         arm.set_end_button_enable()
@@ -199,7 +199,7 @@ def check_right_arm():
 
     try:
         arm = UltraArmP1(A_ROBOT_PORT)
-        arm.set_angles([0,0,90,0],10)
+        print("机械臂运动状态：",arm.set_angles([0,0,90,0],10))
         # 读取当前关节角度
         angles = arm.get_angles_info()
         arm.set_end_button_enable()
