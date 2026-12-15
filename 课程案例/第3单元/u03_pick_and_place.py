@@ -13,7 +13,7 @@ ARM = UltraArmP1("com6")
 ROBOT_SPEED = 40
 
 # 门型运动抬升高度，单位：mm
-SAFE_HEIGHT = 80
+SAFE_HEIGHT = 50
 
 # 木块抓取坐标
 PICK_COORD = [-1.76, 219.57, -75.08, 90.54]
@@ -47,14 +47,14 @@ def pick_and_place(pick: list, place: list):
 
     tmp1[2] += SAFE_HEIGHT
     tmp1 = [round(x, 2) for x in tmp1]
-    ARM.set_coords(tmp1, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_coords(tmp1, ROBOT_SPEED))
 
     # 2. 移动到抓取点
     print("2.移动到抓取点")
 
     tmp1[2] -= SAFE_HEIGHT
     tmp1 = [round(x, 2) for x in tmp1]
-    ARM.set_coords(tmp1, int(ROBOT_SPEED / 2))
+    print("机械臂运动状态：",ARM.set_coords(tmp1, int(ROBOT_SPEED / 2)))
 
     # 3. 吸泵吸气抓取
     print("3.吸泵吸气抓取")
@@ -67,21 +67,21 @@ def pick_and_place(pick: list, place: list):
 
     tmp1[2] += SAFE_HEIGHT
     tmp1 = [round(x, 2) for x in tmp1]
-    ARM.set_coords(tmp1, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_coords(tmp1, ROBOT_SPEED))
 
     # 5. 移动到放置点上方
     print("5.移动到放置点上方")
 
     tmp2[2] += SAFE_HEIGHT
     tmp2 = [round(x, 2) for x in tmp2]
-    ARM.set_coords(tmp2, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_coords(tmp2, ROBOT_SPEED))
 
     # 6. 移动到放置点
     print("6.移动到放置点")
 
     tmp2[2] -= SAFE_HEIGHT
     tmp2 = [round(x, 2) for x in tmp2]
-    ARM.set_coords(tmp2, int(ROBOT_SPEED / 2))
+    print("机械臂运动状态：",ARM.set_coords(tmp2, int(ROBOT_SPEED / 2)))
 
     # 7. 吸泵释放
     print("7.吸泵释放")
@@ -95,7 +95,7 @@ def pick_and_place(pick: list, place: list):
     # 抬升离开放置点
     tmp2[2] += SAFE_HEIGHT
     tmp2 = [round(x, 2) for x in tmp2]
-    ARM.set_coords(tmp2, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_coords(tmp2, ROBOT_SPEED))
 
     # 释放临时变量引用
     tmp1 = tmp2 = None
@@ -114,15 +114,15 @@ if __name__ == "__main__":
     if len(PICK_COORD) != len(PLACE_COORD):
         raise ValueError("抓取点和放置点数量不一致")
     # 机械臂关节运动到零位
-    ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED))
 
     # 机械臂运动到过渡点
-    ARM.set_angles(TEMP_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_angles(TEMP_ANGLE, ROBOT_SPEED))
 
     # 执行木块搬运
     pick_and_place(PICK_COORD, PLACE_COORD)
 
     # 搬运结束，机械臂返回零位
-    ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED)
+    print("机械臂运动状态：",ARM.set_angles(ZERO_ANGLE, ROBOT_SPEED))
 
     print("搬运完成！机械臂已回安全位")

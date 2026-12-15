@@ -344,8 +344,12 @@ def workflow(depalletizing_robot,palletizing_robot,camera,conveyor_belt_directio
             B_Arm.set_conveyor_control(1,conveyor_belt_direction,125,0)
             logger.info("传送带启动")
             logger.info(f"{palletizing_robot.robot_id}传感器开始检测")
+            deadline = time.monotonic() + 30
             while palletizing_robot.get_limit_switch_state()!=1:
-                time.sleep(1)
+                if time.monotonic() >= deadline:
+                    B_Arm.set_conveyor_stop()
+                    raise TimeoutError("接收端30秒未到位，本次搬运结束")
+                time.sleep(0.1)
             time.sleep(3)
             logger.info("检测到木块，传送带停止")
             B_Arm.set_conveyor_stop()
