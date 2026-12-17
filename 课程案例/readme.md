@@ -19,7 +19,6 @@
 | 多轮双向搬运与计时（教材7.5） | `第8单元/u07_cycle_timing.py` |
 | PLC与两臂配合 | `P1&PLC程序/run_plc_handshake.py` |
 | 读取手眼标定位姿 | `P1&图漾相机标定脚本/record_calibration_pose.py` |
-| 相机与机械臂连续运行测试 | `P1&图漾老化/run_rvs_endurance.py` |
 | 展会演示 | `展会运行代码/run_exhibition_cycle.py` |
 
 
